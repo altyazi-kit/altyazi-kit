@@ -19,6 +19,12 @@
     "tiktok"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/altyazi-kit/altyazi-kit.git"
+  },
+  "bugs": "https://github.com/altyazi-kit/altyazi-kit/issues",
+  "homepage": "https://github.com/altyazi-kit/altyazi-kit#readme",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

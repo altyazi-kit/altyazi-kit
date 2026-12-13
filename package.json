@@ -1,0 +1,54 @@
+{
+  "name": "altyazi-kit",
+  "version": "0.1.0",
+  "description": "Turkish-first caption tools for word-timed transcripts: fix speech-to-text with the script, find silences and filler sounds (ııı, eee, um), group short captions, export SRT/VTT.",
+  "keywords": [
+    "turkish",
+    "türkçe",
+    "altyazı",
+    "subtitles",
+    "captions",
+    "srt",
+    "vtt",
+    "whisper",
+    "speech-to-text",
+    "transcript",
+    "filler-words",
+    "silence-removal",
+    "reels",
+    "tiktok"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "altyazi-kit": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.3"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
